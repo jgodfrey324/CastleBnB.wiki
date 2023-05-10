@@ -19,6 +19,11 @@ store = {
         ownerData,
       },
     },
+    currentUserSpots: {
+       [spotId]: {
+          spotData
+       }
+    }
   },
   // Again the idea here is two have separate slices for the different data responses you receive from your routes.
   // For example, you could use each of these slices specifically for the component you are dealing with on the frontend.
